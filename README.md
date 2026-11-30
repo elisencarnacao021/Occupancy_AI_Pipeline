@@ -198,7 +198,7 @@ para organizar o histórico de alterações.
 
 ## 12. Vídeo de apresentação
 
-Link do vídeo: [www.loom.com/share/4e23de46091f409abe582afe4b9ed876](https://www.loom.com/share/4e23de46091f409abe582afe4b9ed876).
+Link do vídeo: [https://drive.google.com/file/d/1Lwsg0bJ1zBcy8Dgev-DHZ7A1j2qz9TMc/view?usp=sharing].
 
 O vídeo apresenta o objetivo, a organização,
 a execução do notebook, os resultados
